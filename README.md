@@ -1,13 +1,16 @@
-
 # Hi, I'm Nachiket Avhad 👋
 
-### Aspiring Data Analyst | Computer Engineering Student
+### Aspiring Data Analyst | B.Tech Computer Engineering Student
 
 I'm pursuing a B.Tech in Computer Engineering at Sandip Institute of Technology and Research Centre (SITRC), Nashik.
 
-I'm developing my skills in data analytics, data visualization, and business intelligence through continuous learning and practical projects.
+I'm passionate about data analytics, data visualization, and business intelligence. I enjoy working with data, discovering meaningful insights, and presenting information through clear visualizations and interactive dashboards.
 
-### 🛠️ Technical Skills
+Currently, I'm strengthening my analytical and technical skills through hands-on projects and continuous learning.
+
+---
+
+## 🛠️ Technical Skills
 
 - **Programming:** Python, SQL
 - **Data Analysis:** Pandas, NumPy
@@ -15,25 +18,72 @@ I'm developing my skills in data analytics, data visualization, and business int
 - **Business Intelligence:** Microsoft Excel, Power BI
 - **Version Control:** Git and GitHub
 
-### 📚 Learning & Development
+---
+
+## 🚀 Featured Projects
+
+### 1. Employee Data Analytics
+
+**Technologies:** Python, SQL, Pandas, SQLite, Power BI, Streamlit
+
+- Developed an employee analytics application by extending an Employee Management System.
+- Implemented employee record management, search, and CRUD operations.
+- Analyzed workforce records, department-wise headcount, salary patterns, and employee trends.
+- Developed an interactive two-page Power BI dashboard.
+- Implemented data export and automated testing.
+
+🔗 [View Employee Data Analytics Project](https://github.com/Nachiket2014/employee_management-system)
+
+### 2. Superstore Sales Data Analysis
+
+**Technologies:** Python, MySQL, Microsoft Excel
+
+- Analyzed a Superstore dataset containing 10,194 rows and 21 columns.
+- Performed data inspection, quality checks, and exploratory data analysis using Python.
+- Used MySQL to validate data and perform business analysis through SQL queries.
+- Developed an interactive Excel dashboard using PivotTables and PivotCharts.
+- Analyzed sales, profit, orders, and business performance.
+
+🔗 [View Superstore Sales Analysis Project](https://github.com/Nachiket2014/Sales-Data-Analysis)
+
+---
+
+## 🎓 Education
+
+**B.Tech in Computer Engineering**
+
+Sandip Institute of Technology and Research Centre (SITRC), Nashik
+
+2025 – 2029
+
+---
+
+## 📜 Certification
+
+**Python for Everybody Specialization**
+
+University of Michigan — Coursera
+
+[View Certificate](https://www.coursera.org/account/accomplishments/specialization/9PGVBPNI6VX5)
+
+---
+
+## 📚 Learning & Development
 
 - Strengthening Python and SQL skills.
-- Practising data analysis and visualization.
-- Developing practical analytics projects.
-- Exploring business intelligence and data-driven insights.
+- Practising data analysis and exploratory data analysis.
+- Developing interactive dashboards and data visualizations.
+- Improving analytical thinking and problem-solving skills.
+- Exploring business intelligence and data-driven decision-making.
 
-### 🎓 Education
+---
 
-**B.Tech in Computer Engineering**  
-Sandip Institute of Technology and Research Centre (SITRC), Nashik  
-Expected Graduation: 2029
+## 🤝 Connect With Me
 
-### 📜 Certification
+- **LinkedIn:** [Nachiket Avhad](https://www.linkedin.com/in/nachiket-avhad-9b0217380/)
+- **GitHub:** [Nachiket2014](https://github.com/Nachiket2014)
+- **Email:** [nachiketavhad20@gmail.com](mailto:nachiketavhad20@gmail.com)
 
-Python for Everybody Specialization — University of Michigan (Coursera)
+---
 
-### 🤝 Connect With Me
-
-- **LinkedIn:** https://www.linkedin.com/in/nachiket-avhad-9b0217380/
-- **GitHub:** https://github.com/Nachiket2014
-- **Email:** nachiketavhad20@gmail.com
+*Always learning, building, and exploring insights through data.*
