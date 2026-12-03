@@ -46,6 +46,18 @@ Currently, I'm strengthening my analytical and technical skills through hands-on
 
 🔗 [View Superstore Sales Analysis Project](https://github.com/Nachiket2014/Sales-Data-Analysis)
 
+### 3. Brazilian E-Commerce Data Analysis (Olist)
+
+**Technologies:** Python, MySQL, SQL, Power BI
+
+- Analyzed the Brazilian E-Commerce Public Dataset by Olist to understand marketplace performance.
+- Performed data inspection and data quality checks using Python.
+- Used MySQL and SQL queries to analyze transactional data and answer business questions.
+- Explored sales, orders, customers, products, and delivery-related trends.
+- Built an interactive Power BI dashboard to present key business metrics and insights.
+
+🔗 [View Brazilian E-Commerce Data Analysis Project](https://github.com/Nachiket2014/olist-ecommerce-data-analysis)
+
 ---
 
 ## 🎓 Education
@@ -83,7 +95,3 @@ University of Michigan — Coursera
 - **LinkedIn:** [Nachiket Avhad](https://www.linkedin.com/in/nachiket-avhad-9b0217380/)
 - **GitHub:** [Nachiket2014](https://github.com/Nachiket2014)
 - **Email:** [nachiketavhad20@gmail.com](mailto:nachiketavhad20@gmail.com)
-
----
-
-*Always learning, building, and exploring insights through data.*
